@@ -32,6 +32,15 @@ Question 3
 
 The two ways are the route path and the query string
 
+ADDING A VIEW LAB
+
+Question 1
+
+A shared View is something that is the same on all the pages therefore we only write the code once and all the other views pull from it. Can this be called inheritance?
+
+Question 2
+
+ViewBag is a class or dictionary
 
 
  
