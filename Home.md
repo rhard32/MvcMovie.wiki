@@ -18,4 +18,20 @@ The method called when clicking about is ActionResult About ()
 
 The method called when clicking Contacts is ActionResult Contact()
 
+**Adding Controller Lab**
+
+Question 1
+
+The Default Route is to send to account for when the url does not contain a action, ID or Parameter.
+
+Qustion 2
+
+The defalut Controller in this application is home and index.
+
+Question 3
+
+The two ways are the route path and the query string
+
+
+
  
