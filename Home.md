@@ -32,7 +32,7 @@ Question 3
 
 The two ways are the route path and the query string
 
-ADDING A VIEW LAB
+**ADDING A VIEW LAB**
 
 Question 1
 
@@ -46,7 +46,7 @@ Question 3
 
 The @Html generates html. The ActionLink method creates a link back to my actual code.
 
-Adding a Model
+**Adding a Model**
 
 Question 1
 A DBContext is a base class in the Entity Framework. DBContext<Movie> says handel getting, storing and updating the class Movie in the database
