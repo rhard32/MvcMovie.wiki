@@ -70,5 +70,17 @@ Question 3
 
 ??????????
 
+Scaffolding Controllers
+
+Question 1
+
+The file that handels validation is controller\moviesControllers
+
+Question 2
+@foreach (var item in Model)
+
+Question 3
+
+My database is in the AppData folder
 
  
