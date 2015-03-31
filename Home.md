@@ -42,5 +42,8 @@ Question 2
 
 ViewBag is a class or dictionary
 
+Question 3
+
+The @Html generates html. The ActionLink method creates a link back to my actual code.
 
  
