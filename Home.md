@@ -1,4 +1,4 @@
-Question 1
+**Question 1**
 
 
 The class that gets called is startup.
@@ -7,7 +7,7 @@ The method is ConfigureAuth
 
 > The class and the method you mentioned are part of the application load process. That will happen before it can display the first page. The first page displayed is the default page, which is represented by the HomeController class, in the Index method.
 
-Question 2
+******Question 2******
 
 The port running my application is  localhost at port #51373
 
@@ -45,5 +45,17 @@ ViewBag is a class or dictionary
 Question 3
 
 The @Html generates html. The ActionLink method creates a link back to my actual code.
+
+Adding a Model
+
+Question 1
+A DBContext is a base class in the Entity Framework. DBContext<Movie> says handel getting, storing and updating the class Movie in the database
+
+Question 2
+The {get; set;}syntax in this instance allows the program to go into the database and modify the five properties of the class Movie. 
+
+The DbSet<Movie> Movies { get; set; } code says I am setting a generic database called movie and I am creating a list from the five properties that I set.
+
+
 
  
