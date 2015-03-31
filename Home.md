@@ -56,6 +56,19 @@ The {get; set;}syntax in this instance allows the program to go into the databas
 
 The DbSet<Movie> Movies { get; set; } code says I am setting a generic database called movie and I am creating a list from the five properties that I set.
 
+Configuring Databases
+
+Question 1
+
+It finds it to because it has the same name
+
+Question 2
+
+????????
+
+Question 3
+
+??????????
 
 
  
