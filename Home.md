@@ -83,4 +83,21 @@ Question 3
 
 My database is in the AppData folder
 
+Understanding Scaffolding Controllers
+
+Question 1
+
+Find is the verb used to load my Edit form
+
+Question 2
+
+Post is the HTTP verb used to store updates
+
+Question 3
+
+Antiforgery
+ValidationMesssage
+ActionResult
+ValidateAntiforgeryMessage
+
  
