@@ -100,4 +100,14 @@ ValidationMesssage
 ActionResult
 ValidateAntiforgeryMessage
 
- 
+ Adding Search
+
+Question 1
+The Search function uses a Get. The reason is that a POST cannot return to the url and get can
+
+Question 2
+
+The controller filters by genre and title
+
+Question 3
+The controller knows because the filter button is hit.
