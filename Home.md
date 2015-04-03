@@ -123,3 +123,16 @@ The it is important because the records will not match and you get an error. **N
 Question 3
 The two methods are Up and Down
 
+Lab 10
+
+Question 1
+Edit Action method
+
+Question 2
+
+httpPost sends the input to ModelStateIsValid and this checks if the input is valid
+
+Question 3
+@Html.EditorFor
+@Html.ValidationMessage
+
