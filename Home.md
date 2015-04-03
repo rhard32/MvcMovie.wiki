@@ -136,3 +136,17 @@ Question 3
 @Html.EditorFor
 @Html.ValidationMessage
 
+Lab 11
+
+Question 1
+
+The application returns a Bad request error
+
+Question 2
+
+It confirms with ValidateAntiForgeryToken 
+
+Question 3
+
+To create an Action Method whose name does not match the Action URL is to artifically change the signature of the post method to include some unused parameter.
+
