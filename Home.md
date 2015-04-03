@@ -111,3 +111,15 @@ The controller filters by genre and title
 
 Question 3
 The controller knows because the filter button is hit.
+
+Migrations and Seeding Lesson 9
+
+Question 1
+The method is Seed
+
+Question 2
+The it is important because the records will not match and you get an error. **Not so sure os this answer**
+
+Question 3
+The two methods are Up and Down
+
